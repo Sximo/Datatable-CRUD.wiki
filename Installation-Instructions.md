@@ -1,3 +1,5 @@
+## Server & PHP Requirment
+
 To make Sximo5 DataTables running on your , you need to make sure your server match with minimum requirment 
 
 * Apache, nginx, or another compatible web server. 
